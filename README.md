@@ -1,6 +1,6 @@
 # CARDHUB: Android sinov nusxasi
 
-[**cardhub.apk ni yuklab olish**](https://github.com/alibekde/cardhub-apk/releases/latest/download/cardhub.apk) (124 MB, versiya 1.0.0)
+[**cardhub.apk ni yuklab olish**](https://github.com/alibekde/cardhub-apk/raw/main/cardhub.apk) (124 MB, versiya 1.0.0)
 
 Bu namoyish (demo) ilova: banklarga ulanmagan, haqiqiy pul o'tkazmaydi. Bank va to'lov tizimlarining nomlari hamda logotiplari o'z egalariga tegishli, ilova ular bilan bog'liq emas.
 
